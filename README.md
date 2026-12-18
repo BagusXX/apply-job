@@ -1,8 +1,25 @@
 # Apply Job Training
 
-Aplikasi latihan Full Stack Developer untuk Bagus Surya Atmaja, dibangun di atas Laravel 12 dengan satu halaman latihan interaktif. Tujuannya bukan mengejar semua teknologi, tetapi menutup celah yang paling sering diminta pasar kerja dan membuktikan kemampuan lewat praktik.
+Aplikasi latihan Full Stack Developer untuk Bagus Surya Atmaja, dibangun di atas Laravel 12 dengan halaman latihan interaktif dan katalog produk. Tujuannya bukan mengejar semua teknologi, tetapi menutup celah yang paling sering diminta pasar kerja dan membuktikan kemampuan lewat praktik.
 
 Repo: https://github.com/BagusXX/apply-job
+
+## Praktik Laravel di /produk
+
+Dari folder proyek yang sudah memiliki .env, APP_KEY, dependensi Composer dan database lokal aktif, jalankan perintah berikut. Gunakan database latihan karena katalog ini dipakai bersama.
+
+```sh
+php artisan migrate
+php artisan latihan:akun admin@example.test --admin
+php artisan latihan:akun anggota@example.test
+php artisan serve
+```
+
+Masukkan kata sandi masing-masing akun saat diminta (minimal 12 karakter). Buka http://127.0.0.1:8000/produk lalu masuk. Perintah akun hanya membuat pengguna baru.
+
+1. **Auth dan otorisasi**. Coba tambah dan ubah produk sebagai anggota. Hanya admin yang dapat menghapus. Controller juga memeriksa hak akses saat menerima DELETE.
+2. **REST API**. Buka Network di DevTools. Lihat JSON memakai GET /api/products, tambah memakai POST ke URL yang sama. Ubah memakai GET lalu PUT /api/products/{id}, hapus memakai DELETE ke URL tersebut. Endpoint menggunakan sesi web, header Accept application/json dan token CSRF untuk perubahan data. ProductRequest memvalidasi nama, harga rupiah dan kategori.
+3. **N+1**. Jalankan `php artisan test --filter=CatalogTest` dengan SQLite untuk pengujian. Untuk tiga produk, tes mengharapkan empat query saat kategori diakses satu per satu dan dua query untuk daftar API dengan eager loading. Halaman Blade mengambil pilihan kategori untuk formulir secara terpisah.
 
 ## Kenapa aplikasi ini dibuat
 

@@ -1,0 +1,28 @@
+* { box-sizing: border-box }
+body { margin: auto; max-width: 1080px; padding: 24px; background: #f3f6f8; color: #162d41; font: 16px/1.55 system-ui,sans-serif }
+header, article, nav { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap }
+main { margin-top: 56px }
+a, small { color: #086957; font-weight: 700 }
+small { letter-spacing: .14em }
+h1 { font-size: clamp(32px,5vw,52px); letter-spacing: -.045em; margin: 4px 0 }
+h2 { font-size: 21px; margin: 0 }
+.grid { display: grid; grid-template-columns: 1fr 2fr; align-items: start; gap: 22px; margin-top: 30px }
+.panel { min-width: 0; background: white; border: 1px solid #dae2e6; border-radius: 18px; padding: 24px }
+.login { max-width: 420px; margin: auto }
+label { display: block; margin: 18px 0; font-weight: 600 }
+input, select, button { font: inherit; padding: 10px 14px; border-radius: 9px; border: none }
+input, select { width: 100%; margin-top: 6px; background: white; border: 1px solid #b4c5cc }
+button { cursor: pointer; font-weight: 600; background: #086957; color: white }
+button:disabled { opacity: .6 }
+.light { background: #e6f4ef; color: #07594b }
+.danger, [role=alert] { color: #a52537 }
+.danger { background: #fff0f1 }
+article { border-top: 1px solid #e0e8ea; margin-top: 16px; padding-top: 16px }
+article div { flex: 1; overflow-wrap: anywhere }
+nav:not(:empty) { margin-top: 22px }
+@media (max-width: 740px) {
+    body { padding: 16px }
+    main { margin-top: 28px }
+    .grid { grid-template-columns: 1fr }
+    article div { flex-basis: 100% }
+}

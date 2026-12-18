@@ -27,6 +27,7 @@
 
 <main class="page">
     <section class="hero">
+        <a href="{{ route('products') }}" style="color:inherit;font-weight:700">Buka latihan katalog produk →</a>
         <p class="eyebrow">Untuk Bagus • Laravel PHP sebagai kekuatan utama • Rust sebagai diferensiasi</p>
         <h1>Mulai dulu. Kecil, konsisten, lalu makin jago.</h1>
         <p class="hero-copy">
