@@ -8,6 +8,6 @@ class TrainingController extends Controller
 {
     public function index(): View
     {
-        return view('training');
+        return view('learn');
     }
 }

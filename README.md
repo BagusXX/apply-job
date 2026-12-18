@@ -4,6 +4,12 @@ Aplikasi latihan Full Stack Developer untuk Bagus Surya Atmaja, dibangun di atas
 
 Repo: https://github.com/BagusXX/apply-job
 
+## Mulai belajar di /
+
+Buka halaman utama tanpa login. Pilih satu dari 15 materi, baca contoh dan bedah kode, lalu coba tugasnya di proyek lokal. Jawaban kuis yang benar menandai materi selesai. Buka latihan interview untuk membandingkan penjelasanmu dengan contoh jawaban. Posisi terakhir dan progres kuis disimpan di browser.
+
+Materi ada di public/js/lessons.js. Tampilan memakai resources/views/learn.blade.php, public/css/learn.css dan public/js/learn.js. Modul Full Stack dan checklist sebelumnya tetap tersedia di /latihan-lengkap.
+
 ## Praktik Laravel di /produk
 
 Dari folder proyek yang sudah memiliki .env, APP_KEY, dependensi Composer dan database lokal aktif, jalankan perintah berikut. Gunakan database latihan karena katalog ini dipakai bersama.
@@ -138,7 +144,3 @@ php artisan test --filter=TrainingPageTest
 ## Catatan progress
 
 Progress checklist disimpan lokal di browser melalui `localStorage`. Mengganti browser, membersihkan data situs, atau memakai mode privat dapat membuat progress tidak terlihat. Tombol **Reset progress** menghapus checklist yang tersimpan.
-
-
-pass : BelajarLaravel123!
-
