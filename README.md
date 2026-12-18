@@ -138,3 +138,7 @@ php artisan test --filter=TrainingPageTest
 ## Catatan progress
 
 Progress checklist disimpan lokal di browser melalui `localStorage`. Mengganti browser, membersihkan data situs, atau memakai mode privat dapat membuat progress tidak terlihat. Tombol **Reset progress** menghapus checklist yang tersimpan.
+
+
+pass : BelajarLaravel123!
+
